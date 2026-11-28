@@ -5,7 +5,8 @@
 # ========================================
 
 if command -v doas >/dev/null 2>&1; then
-    alias sudo='doas'
+    alias sudo='doas '
+    alias su='doas -s'
     alias sudoedit='doas micro'
 else
     alias sudo='sudo '
