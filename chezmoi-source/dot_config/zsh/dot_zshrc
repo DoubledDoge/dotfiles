@@ -6,7 +6,7 @@ __DOTFILES_SHELL_NAME="zsh"
 # ZINIT INITIALIZATION
 # ========================================
 
-ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
+ZINIT_HOME="${XDG_DATA_DIRS:-${HOME}/.local/share}/zinit/zinit.git"
 
 if [[ ! -d "$ZINIT_HOME" ]]; then
    mkdir -p "$(dirname $ZINIT_HOME)"
