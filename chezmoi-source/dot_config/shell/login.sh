@@ -9,7 +9,7 @@ export XDG_DATA_HOME="$HOME/.local/share:/usr/local/share:/usr/share:/var/lib/fl
 export XDG_STATE_HOME="$HOME/.local/state"
 export XDG_CACHE_HOME="$HOME/.cache"
 
-mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME_" "$XDG_STATE_HOME" "$XDG_CACHE_HOME"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_STATE_HOME" "$XDG_CACHE_HOME"
 
 # ========================================
 # APPLICATION-SPECIFIC CONFIGURATION
