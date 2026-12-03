@@ -10,14 +10,12 @@ packages:
     - duf
     - btop
     - jq
-    - direnv
     - micro
     - bash-completion
     - 7zip
     - ffmpeg
     - yt-dlp
   debian:
-    - build-essential
     - bat
     - fd-find
     - less
@@ -30,7 +28,6 @@ packages:
     - pkg-config
     - wget2
   arch:
-    - base-devel
     - bat
     - fd
     - less
@@ -41,7 +38,6 @@ packages:
     - openssl
     - tealdeer
   fedora:
-    - "@development-tools"
     - bat
     - fd-find
     - less
