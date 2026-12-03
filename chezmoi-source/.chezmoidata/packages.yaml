@@ -79,7 +79,6 @@ binary_fixups:
   - { src: /usr/bin/fdfind, dst: fd }
 
 tools:
-  nerd_font_url: "https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Monaspace.zip"
   bat_extras_repo: "https://github.com/eth-p/bat-extras.git"
   yazi_url: "https://github.com/sxyazi/yazi/releases/latest/download/yazi-x86_64-unknown-linux-gnu.zip"
   zellij_url: "https://github.com/zellij-org/zellij/releases/latest/download/zellij-x86_64-unknown-linux-musl.tar.gz"
