@@ -35,7 +35,7 @@ fi
 
 if ! command -v chezmoi >/dev/null 2>&1; then
     install "chezmoi"
-    sh -c "$(curl -fsLS get.chezmoi.io)" -- -b "$HOME/.local/bin"
+    as_root sh -c "$(curl -fsLS get.chezmoi.io)" -- -b "$HOME/.local/bin"
     export PATH="$HOME/.local/bin:$PATH"
 fi
 
