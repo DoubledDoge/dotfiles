@@ -1,10 +1,3 @@
-# Reduce keepalives while running on battery power.
-Match exec "systemd-ac-power"
-    ServerAliveInterval 30
-    ServerAliveCountMax 3
-    ControlPersist 5m
-    TCPKeepAlive no
-
 Host *
     ExitOnForwardFailure yes
 
