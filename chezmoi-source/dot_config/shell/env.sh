@@ -33,7 +33,19 @@ add_to_path "$HOME/.dotnet/bin"
 add_to_path "$HOME/go/bin"
 add_to_path "$HOME/.spicetify"
 add_to_path "$HOME/.cargo/bin"
-add_to_path "$HOME/.local/share/JetBrains/Toolbox/scripts"
+
+if [ -f "$HOME/.cargo/env" ]; then
+    . "$HOME/.cargo/env"
+fi
+
+if [ -n "${BASH_VERSION-}" ]; then
+    case $- in
+        *i*)
+            BASHRC_PATH="$HOME/.config/bash/bashrc"
+            [ -r "$BASHRC_PATH" ] && . "$BASHRC_PATH"
+            ;;
+    esac
+fi
 
 # ========================================
 # FZF
@@ -129,3 +141,5 @@ if command -v ssh-agent >/dev/null 2>&1; then
         fi
     fi
 fi
+
+
