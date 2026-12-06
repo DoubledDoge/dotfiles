@@ -1,5 +1,0 @@
-#!/usr/bin/env bash
-
-[ -r "$HOME/.config/shell/profile.sh" ] && . "$HOME/.config/shell/profile.sh"
-
-[ -r "$HOME/.config/bash/bash_profile.local" ] && . "$HOME/.config/bash/bash_profile.local"
