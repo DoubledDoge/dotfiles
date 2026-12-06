@@ -33,7 +33,7 @@ add_to_path "$HOME/.dotnet/bin"
 add_to_path "$HOME/go/bin"
 add_to_path "$HOME/.spicetify"
 add_to_path "$HOME/.cargo/bin"
-add_to_path "$HOME/.local/share/JetBrains/Toolbox/scripts
+add_to_path "$HOME/.local/share/JetBrains/Toolbox/scripts"
 
 if [ -f "$HOME/.cargo/env" ]; then
     . "$HOME/.cargo/env"
@@ -71,7 +71,7 @@ export XDG_STATE_HOME="$HOME/.local/state"
 export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_DIRS="/usr/local/share:/usr/share:/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/exports/share"
 
-mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_STATE_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_DIRS"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_STATE_HOME" "$XDG_CACHE_HOME"
 
 # ========================================
 # APPLICATION-SPECIFIC CONFIGURATION
