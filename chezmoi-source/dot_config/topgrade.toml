@@ -1,6 +1,6 @@
 [misc]
 
-disable = ["github_cli_skills", "github_cli_extensions", "micro", "yazi", "jetbrains_toolbox", "jetbrains_plugins"]
+disable = ["github_cli_skills", "github_cli_extensions", "micro", "yazi", "jetbrains_toolbox", "jetbrains_aqua", "jetbrains_idea", "jetbrains_pycharm", "jetbrains_goland", "jetbrains_clion", "jetbrains_rustrover", "jetbrains_rubymine", "jetbrains_webstorm", "jetbrains_phpstorm", "jetbrains_datagrip", "jetbrains_dataspell", "jetbrains_gateway", "jetbrains_rider", "jetbrains_mps"]
 
 pre_sudo = true
 
