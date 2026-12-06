@@ -1,5 +1,0 @@
-#!/usr/bin/env zsh
-
-[ -r "$HOME/.config/shell/profile.sh" ] && source "$HOME/.config/shell/profile.sh"
-
-[[ -f "$HOME/.config/zsh/zprofile.local" ]] && source "$HOME/.config/zsh/zprofile.local"
