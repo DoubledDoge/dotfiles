@@ -107,7 +107,6 @@ zstyle ':fzf-tab:*' switch-group ',' '.'
 # SHARED ENVIRONMENT, ALIASES & FUNCTIONS
 # ========================================
 
-[[ -f "$HOME/.config/shell/env.sh" ]] && source "$HOME/.config/shell/env.sh"
 [[ -f "$HOME/.config/shell/aliases.sh" ]] && source "$HOME/.config/shell/aliases.sh"
 [[ -f "$HOME/.config/shell/functions.sh" ]] && source "$HOME/.config/shell/functions.sh"
 
