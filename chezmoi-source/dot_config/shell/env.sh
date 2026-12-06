@@ -33,7 +33,6 @@ add_to_path "$HOME/.dotnet/bin"
 add_to_path "$HOME/go/bin"
 add_to_path "$HOME/.spicetify"
 add_to_path "$HOME/.cargo/bin"
-add_to_path "$HOME/.local/share/JetBrains/Toolbox/scripts"
 
 if [ -f "$HOME/.cargo/env" ]; then
     . "$HOME/.cargo/env"
