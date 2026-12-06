@@ -11,7 +11,7 @@ assume_yes = true
 no_self_update = true
 
 [linux]
-arch_package_manager = "paru"
+arch_package_manager = "pacman"
 
 show_arch_news = true
 
