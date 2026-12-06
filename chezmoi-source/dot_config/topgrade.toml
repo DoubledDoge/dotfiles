@@ -1,6 +1,6 @@
 [misc]
 
-disable = ["github_cli_skills", "micro", "yazi"]
+disable = ["github_cli_skills", "github_cli_extensions", "micro", "yazi", "jetbrains_toolbox", "jetbrains_plugins"]
 
 pre_sudo = true
 
