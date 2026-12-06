@@ -1,7 +1,5 @@
 #!/bin/sh
 
-[ -r "$HOME/.config/shell/login.sh" ] && . "$HOME/.config/shell/login.sh"
-
 if [ -d "$HOME/.local/bin" ]; then
     PATH="$HOME/.local/bin:$PATH"
 fi
