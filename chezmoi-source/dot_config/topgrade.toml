@@ -1,27 +1,21 @@
 [misc]
-
 disable = ["github_cli_skills", "github_cli_extensions", "micro", "yazi", "jetbrains_toolbox", "jetbrains_aqua", "jetbrains_idea", "jetbrains_pycharm", "jetbrains_goland", "jetbrains_clion", "jetbrains_rustrover", "jetbrains_rubymine", "jetbrains_webstorm", "jetbrains_phpstorm", "jetbrains_datagrip", "jetbrains_dataspell", "jetbrains_gateway", "jetbrains_rider", "jetbrains_mps"]
-
 pre_sudo = true
-
 cleanup = true
-
 assume_yes = true
-
 no_self_update = true
+ssh_arguments = "-o ConnectTimeout=2"
+set_title = true
 
 [linux]
 arch_package_manager = "pacman"
 
-show_arch_news = true
-
-
 [git]
+max_concurrency = 5
 arguments = "--rebase --autostash"
 
 [cargo]
 git = true
-
 
 [rustup]
 channels = ["stable"]
