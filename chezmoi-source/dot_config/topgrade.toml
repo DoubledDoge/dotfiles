@@ -3,7 +3,6 @@ disable = ["github_cli_skills", "github_cli_extensions", "micro", "yazi", "jetbr
 pre_sudo = true
 cleanup = true
 assume_yes = true
-no_self_update = true
 ssh_arguments = "-o ConnectTimeout=2"
 set_title = true
 
