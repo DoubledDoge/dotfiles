@@ -35,7 +35,7 @@ alias h='history'
 alias p='ps -f'
 
 alias c='clear'
-alias update='topgrade'
+alias update='topgrade --disable self_update'
 alias ofetch='onefetch'
 alias lzg='lazygit'
 alias zj='zellij'
